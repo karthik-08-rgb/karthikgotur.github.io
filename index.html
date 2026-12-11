@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sagar Kukkugol — Information Science & Engineering student, full-stack developer and computer vision enthusiast.">
-<title>Sagar-Kukkugol-Full_Stack_Developer</title>
+<meta name="description" content="Karthik Gonibasappa Gotur — Software Engineer, AI/ML & Full-Stack Developer from Bengaluru. Experienced in C#/.NET/WPF, React/TypeScript, Python, FastAPI, and Computer Vision.">
+<meta property="og:title" content="Karthik Gotur — Software Engineer | AI & Full-Stack Developer">
+<meta property="og:description" content="Computer Science graduate (8.83 CGPA) & Software Engineer Intern at Intech Additive Solutions. Building C#/.NET desktop apps, React/TypeScript platforms, and AI/ML systems.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c0c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23943d24'%3EKG%3C/text%3E%3C/svg%3E">
+<title>Karthik Gotur — Software Engineer | AI &amp; Full-Stack Developer</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,7 +59,7 @@ textarea:focus-visible {
 
 
 /* =========================
-   INTRO SPLASH — SSK
+   INTRO SPLASH — KG
 ========================= */
 .intro-splash {
   position: fixed;
@@ -111,7 +115,7 @@ textarea:focus-visible {
   -webkit-background-clip: text;
   background-clip: text;
   filter: drop-shadow(0 0 22px rgba(168, 66, 36, 0.42));
-  animation: sskLogoIn 0.8s cubic-bezier(.2,.8,.2,1) both;
+  animation: kgLogoIn 0.8s cubic-bezier(.2,.8,.2,1) both;
 }
 
 .intro-subtitle {
@@ -121,7 +125,7 @@ textarea:focus-visible {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: #687384;
-  animation: sskSubIn 0.7s 0.18s ease both;
+  animation: kgSubIn 0.7s 0.18s ease both;
 }
 
 .intro-progress {
@@ -140,10 +144,10 @@ textarea:focus-visible {
   height: 100%;
   background: linear-gradient(90deg, #a84224, #d66a3a);
   box-shadow: 0 0 12px rgba(168, 66, 36, 0.75);
-  animation: sskProgress 1.45s cubic-bezier(.65,0,.35,1) forwards;
+  animation: kgProgress 1.45s cubic-bezier(.65,0,.35,1) forwards;
 }
 
-@keyframes sskLogoIn {
+@keyframes kgLogoIn {
   from {
     opacity: 0;
     transform: translateY(18px) scale(0.94);
@@ -156,7 +160,7 @@ textarea:focus-visible {
   }
 }
 
-@keyframes sskSubIn {
+@keyframes kgSubIn {
   from {
     opacity: 0;
     transform: translateY(8px);
@@ -167,7 +171,7 @@ textarea:focus-visible {
   }
 }
 
-@keyframes sskProgress {
+@keyframes kgProgress {
   from { width: 0; }
   to { width: 100%; }
 }
@@ -909,14 +913,56 @@ nav {
 }
 
 
-/* PROJECT-SPECIFIC IMAGE TREATMENT */
+/* PROJECT-SPECIFIC CARD VISUALS */
 
 .project-card:nth-child(1) .project-media {
-  background: #0c1118;
+  background: radial-gradient(circle at 25% 25%, rgba(148, 61, 36, 0.24), transparent 55%), #0c1118;
 }
 
 .project-card:nth-child(2) .project-media {
-  background: #10100e;
+  background: radial-gradient(circle at 75% 30%, rgba(148, 61, 36, 0.22), transparent 55%), #10100e;
+}
+
+.project-card:nth-child(3) .project-media {
+  background: radial-gradient(circle at 30% 70%, rgba(148, 61, 36, 0.2), transparent 55%), #0e1114;
+}
+
+.project-card:nth-child(4) .project-media {
+  background: radial-gradient(circle at 70% 65%, rgba(148, 61, 36, 0.2), transparent 55%), #120f0e;
+}
+
+.project-visual {
+  width: 100%;
+  height: 100%;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-image:
+    linear-gradient(rgba(255, 251, 240, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 251, 240, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.project-visual-metric {
+  position: relative;
+  z-index: 3;
+  font-family: var(--display);
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--cream);
+  line-height: 1.15;
+}
+
+.project-visual-sub {
+  position: relative;
+  z-index: 3;
+  margin-top: 6px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 
@@ -1017,7 +1063,7 @@ nav {
 .cert-card:last-child { }
 
 @media (min-width: 901px) {
-  .cert-grid { grid-template-columns: repeat(3, 1fr); }
+  .cert-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 900px) { .cert-grid { grid-template-columns: 1fr; } }
@@ -1519,12 +1565,12 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 <body class="splash-lock">
 
   <!-- =========================
-       SSK INTRO SPLASH
+       KG INTRO SPLASH
   ========================= -->
   <div class="intro-splash" id="introSplash" aria-hidden="true">
     <div class="intro-splash-inner">
-      <div class="intro-logo">SSK</div>
-      <div class="intro-subtitle">Sagar Kukkugol · Portfolio</div>
+      <div class="intro-logo">KG</div>
+      <div class="intro-subtitle">Karthik Gotur · Portfolio</div>
       <div class="intro-progress" aria-hidden="true">
         <span></span>
       </div>
@@ -1545,7 +1591,7 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 <nav>
   <div class="container nav-inner">
 
-    <a class="logo hybrid-logo" href="#home" aria-label="Sagar Kukkugol home"><span class="hybrid-spider" aria-hidden="true">🕷️</span>&nbsp;sagar</span></a>
+    <a class="logo hybrid-logo" href="#home" aria-label="Karthik Gotur home"><span class="dot">&gt;_</span>&nbsp;karthik</a>
 
     <div class="nav-links" id="navLinks">
       <a class="active" href="#home">Home</a>
@@ -1575,24 +1621,23 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
         <div class="hero-kicker">
           <span class="pulse-dot"></span>
-          OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES
+          SOFTWARE ENGINEER · AI/ML &amp; FULL-STACK DEVELOPER
           <span class="hybrid-system">SYSTEM ONLINE</span>
         </div>
 
         <h1>
-          <span class="white letter-cascade" id="nameAnimation">Sagar</span>
+          <span class="white letter-cascade" id="nameAnimation">Karthik</span>
           <br>
-          <span class="orange">Kukkugol</span></h1>
+          <span class="orange">Gotur</span></h1>
 
         <div class="hero-sub">
           <span id="typedText"></span><span class="type-caret">|</span>
         </div>
 
         <p class="hero-desc">
-          Final-year Information Science &amp; Engineering student at BMS College
-          of Engineering, Bengaluru. I work across the stack - MERN, Python, and
-          computer vision - turning live data streams into products people can
-          actually use.
+          Computer Science graduate from Bangalore Institute of Technology (8.83/10 CGPA)
+          currently working as a Software Engineer Intern at Intech Additive Solutions.
+          Building C#/.NET/WPF desktop apps, React/TypeScript platforms, and end-to-end AI/ML systems.
         </p>
 
         <div class="hero-actions">
@@ -1606,7 +1651,7 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
           </a>
 
           <button class="btn resume-trigger" type="button" id="openResumeModal">
-            Resume 
+            Resume
           </button>
 
           <div class="hero-eyes" aria-hidden="true">
@@ -1625,10 +1670,10 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
         <div class="socials">
 
           <!-- LinkedIn -->
-          <a class="social" href="https://www.linkedin.com/in/sagarkukkugol/" target="_blank" rel="noopener" aria-label="LinkedIn" data-label="LinkedIn">in</a>
+          <a class="social" href="https://www.linkedin.com/in/karthik-gotur-5bb32b252/" target="_blank" rel="noopener" aria-label="LinkedIn" data-label="LinkedIn">in</a>
 
           <!-- GitHub -->
-          <a class="social" href="https://github.com/sagarkukkugol" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub">
+          <a class="social" href="https://github.com/karthik-08-rgb" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub">
             <svg class="github-social-svg" viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
               <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.28 1.19-3.09 0 0-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.81 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.08.78 2.17v3.22c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
             </svg>
@@ -1647,17 +1692,18 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
       <!-- HERO IMAGE -->
       <div class="hero-art reveal" id="heroPhotoReveal">
         <img
-          src="profile.jpg"
-          alt="Sagar Kukkugol — Information Science & Engineering student"
+          src="public/images/profile.jpg"
+          alt="Karthik Gonibasappa Gotur — Software Engineer"
           loading="eager"
           fetchpriority="high"
+          onerror="this.onerror=null;this.src='public/images/profile-placeholder.svg';"
         >
         <span
           class="photo-reveal-hint"
           id="photoRevealHint"
           tabindex="0"
           role="button"
-          aria-label="Hover here to reveal Sagar's photo"
+          aria-label="Hover here to reveal Karthik's photo"
         >Hover here to reveal me</span>
       </div>
 
@@ -1675,28 +1721,26 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
         <div class="eyebrow">A little more</div>
 
-        <h2 class="section-title">About <br><span class="orange">Sagar</span></h2>
+        <h2 class="section-title">About <br><span class="orange">Karthik</span></h2>
 
         <p>
-          I'm a final-year Information Science &amp; Engineering student at BMS
-          College of Engineering, Bengaluru, comfortable across the stack with
-          the MERN ecosystem, Flask and REST APIs - with a specific pull toward
-          real-time features: sockets, streaming video and live data sync. I've
-          also built production-style computer vision pipelines with YOLOv5,
-          OpenCV and custom object tracking, turning raw video feeds into
-          structured, actionable signals.
+          Computer Science graduate from Bangalore Institute of Technology (8.83/10 CGPA)
+          currently working as a Software Engineer Intern at Intech Additive Solutions.
+          Experienced in building C#/.NET/WPF desktop applications, full-stack React/TypeScript
+          web platforms, and end-to-end AI/ML and computer vision systems. Focused on architecting
+          clean, scalable software that delivers measurable real-world impact.
         </p>
 
       </div>
 
       <div class="about-facts reveal">
 
-        <div class="fact"><span>Location</span><span>Bengaluru, India</span></div>
-        <div class="fact"><span>Degree</span><span>B.E. - Information Science &amp; Engineering</span></div>
-        <div class="fact"><span>Institution</span><span>BMS College of Engineering</span></div>
-        <div class="fact"><span>CGPA</span><span>9.0 / 10</span></div>
-        <div class="fact"><span>Focus areas</span><span>Full-stack, real-time systems, computer vision</span></div>
-        <div class="fact"><span>Status</span><span>Open to software engineering opportunities</span></div>
+        <div class="fact"><span>Location</span><span>Bengaluru, Karnataka, India</span></div>
+        <div class="fact"><span>Degree</span><span>B.E. — Computer Science &amp; Engineering</span></div>
+        <div class="fact"><span>Institution</span><span>Bangalore Institute of Technology (BIT)</span></div>
+        <div class="fact"><span>CGPA</span><span>8.83 / 10</span></div>
+        <div class="fact"><span>Focus areas</span><span>C#/.NET/WPF, React/TypeScript, AI/ML &amp; RAG</span></div>
+        <div class="fact"><span>Current Role</span><span>Software Engineer Intern @ Intech Additive Solutions</span></div>
 
       </div>
 
@@ -1716,8 +1760,8 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
           <h4 class="section-title">Projects <br><span class="orange">I've built</span></h4>
         </div>
         <p>
-          Full-stack and computer-vision projects built solo and during my
-          internship, spanning real-time communication and live video analysis.
+          Production-focused GenAI, medical imaging, full-stack, and machine
+          learning systems engineered for measurable accuracy and reliability.
         </p>
       </div>
 
@@ -1725,221 +1769,174 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
         <!-- PROJECT 01 -->
         <article class="project-card reveal">
-
           <div class="project-media">
-
-            <img
-              src="project-chat.png"
-              alt="Real-Time Chat Application with Ledger interface"
-              loading="lazy"
-            >
-
-            <span class="project-badge">
-              01 / FULL-STACK
-            </span>
-
-            <span class="project-index">
-              01
-            </span>
-
-            <span class="project-image-arrow" aria-hidden="true">
-              ↗
-            </span>
-
+            <div class="project-visual">
+              <div class="project-visual-metric">AST + RAG + MCP Server</div>
+              <div class="project-visual-sub">GenAI Repository Intelligence</div>
+            </div>
+            <span class="project-badge">01 / GENAI FLAGSHIP</span>
+            <span class="project-index">01</span>
+            <span class="project-image-arrow" aria-hidden="true">↗</span>
           </div>
 
           <div class="project-body">
-
-            <div class="project-num">
-              REALTIME · COMMUNICATION
-            </div>
-
-            <h3>
-              Real-Time Chat Application with Ledger
-            </h3>
-
+            <div class="project-num">GENAI · RAG ARCHITECTURE</div>
+            <h3>Repo Sage — AI-Powered Repository Intelligence &amp; RAG Platform</h3>
             <p>
-              Full-stack communication platform with one-to-one messaging,
-              authentication, AI chat assistance, voice/video calling and
-              an in-chat ledger for seamless transaction tracking and
-              real-time synchronization.
+              Architected an end-to-end codebase analysis and developer assistant
+              featuring AST repository parsing, vector embeddings, RAG workflows,
+              FastAPI endpoints, an MCP server, and an interactive React dashboard.
             </p>
-
             <div class="tags">
-              <span class="tag">MongoDB</span>
-              <span class="tag">Express.js</span>
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
               <span class="tag">React</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">Socket.io</span>
-              <span class="tag">WebRTC</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">LLM / RAG</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Alembic</span>
             </div>
-
             <div class="proj-foot">
-              <span class="cat">
-                Jan 2026 – Apr 2026
-              </span>
-
+              <span class="cat">GenAI Flagship</span>
               <a
-                href="https://github.com/sagarkukkugol/fullstack-real-time-chat-app/tree/ledger"
+                href="https://github.com/karthik-08-rgb/repo-sage-a-gen-ai-project"
                 target="_blank"
                 rel="noopener"
                 class="proj-link"
               >
-                View Repository 
+                View Repository
               </a>
             </div>
-
           </div>
-
         </article>
 
         <!-- PROJECT 02 -->
-         
-<article class="project-card reveal">
-
-  <div class="project-media">
-
-    <img
-      src="project-pharma.png"
-      alt="Blockchain-Based Pharmaceutical Supply Chain Management System"
-      loading="lazy"
-    >
-
-    <span class="project-badge">
-      02 / BLOCKCHAIN
-    </span>
-
-    <span class="project-index">
-      02
-    </span>
-
-    <span class="project-image-arrow" aria-hidden="true">
-      ↗
-    </span>
-
-  </div>
-
-  <div class="project-body">
-
-    <div class="project-num">
-      BLOCKCHAIN · PHARMACEUTICAL
-    </div>
-
-    <h3>
-      Blockchain-Based Pharmaceutical Supply Chain Management
-    </h3>
-
-    <p>
-      Decentralized pharmaceutical supply chain platform that ensures
-      medicine traceability and transparency through blockchain-based
-      batch registration, ownership tracking, QR code verification,
-      delivery status monitoring, and secure product history.
-    </p>
-
-    <div class="tags">
-      <span class="tag">Solidity</span>
-      <span class="tag">Hardhat</span>
-      <span class="tag">React</span>
-      <span class="tag">Node.js</span>
-      <span class="tag">Express.js</span>
-      <span class="tag">Ethers.js</span>
-      <span class="tag">MetaMask</span>
-      <span class="tag">IPFS</span>
-    </div>
-
-    <div class="proj-foot">
-
-      <span class="cat">
-        Feb 2026 - Nov 2026
-      </span>
-
-      <a
-        href="https://github.com/sagarkukkugol/blockchain-based-pharmaceutical-supply-chain"
-        target="_blank"
-        rel="noopener"
-        class="proj-link"
-      >
-        View Repository
-      </a>
-
-    </div>
-
-  </div>
-
-</article>
-
-
-
-
-        <!-- PROJECT 03 -->
-
         <article class="project-card reveal">
-
           <div class="project-media">
-
-            <img
-              src="project-traffic.png"
-              alt="Real-Time Traffic Congestion Detection dashboard"
-              loading="lazy"
-            >
-
-            <span class="project-badge">
-              03 / COMPUTER VISION
-            </span>
-
-            <span class="project-index">
-              03
-            </span>
-
-            <span class="project-image-arrow" aria-hidden="true">
-              ↗
-            </span>
-
+            <div class="project-visual">
+              <div class="project-visual-metric">94% Accuracy · 5,000+ Scans</div>
+              <div class="project-visual-sub">DenseNet121 &amp; VGG16 Inference</div>
+            </div>
+            <span class="project-badge">02 / MEDICAL AI</span>
+            <span class="project-index">02</span>
+            <span class="project-image-arrow" aria-hidden="true">↗</span>
           </div>
 
           <div class="project-body">
-
-            <div class="project-num">
-              AI · COMPUTER VISION
-            </div>
-
-            <h3>
-              Real-Time Traffic Congestion Detection
-            </h3>
-
+            <div class="project-num">DEEP LEARNING · HEALTHCARE</div>
+            <h3>AI-Powered Diagnostic Imaging System</h3>
             <p>
-              Full-stack computer-vision web application that detects and
-              tracks vehicles and pedestrians from uploaded videos and
-              live camera feeds, with SORT-based tracking, speed estimation
-              and Low / Moderate / High congestion classification.
+              Built an end-to-end medical imaging system for automated disease detection
+              across 5,000+ X-ray and MRI scans. Fine-tuned DenseNet121 and VGG16 CNNs
+              to achieve 94% classification accuracy, paired with a Flask web app for
+              real-time inference, modality detection, SQLite tracking, and automated PDF reports.
             </p>
-
             <div class="tags">
               <span class="tag">Python</span>
-              <span class="tag">YOLOv5</span>
-              <span class="tag">OpenCV</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">DenseNet121 / VGG16</span>
               <span class="tag">Flask</span>
-              <span class="tag">SORT</span>
-              <span class="tag">REST API</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">CNN</span>
             </div>
-
             <div class="proj-foot">
-              <span class="cat">
-                Aug 2025 – Oct 2025
-              </span>
-
+              <span class="cat">Apr 2025 – May 2025 · Team: 4</span>
               <a
-                href="https://github.com/sagarkukkugol/Traffic-congestion-detection"
+                href="https://github.com/karthik-08-rgb"
                 target="_blank"
                 rel="noopener"
                 class="proj-link"
               >
-                View Repository 
+                View GitHub
               </a>
             </div>
+          </div>
+        </article>
 
+        <!-- PROJECT 03 -->
+        <article class="project-card reveal">
+          <div class="project-media">
+            <div class="project-visual">
+              <div class="project-visual-metric">REST APIs + Live Analytics</div>
+              <div class="project-visual-sub">Rider Onboarding &amp; Referrals</div>
+            </div>
+            <span class="project-badge">03 / FULL-STACK</span>
+            <span class="project-index">03</span>
+            <span class="project-image-arrow" aria-hidden="true">↗</span>
           </div>
 
+          <div class="project-body">
+            <div class="project-num">FULL-STACK · POSTGRESQL</div>
+            <h3>Road Warrior Rider Network — Rider Management System</h3>
+            <p>
+              Engineered a centralized full-stack web platform for rider onboarding and
+              referral-driven growth. Built secure REST APIs for registration, referral
+              tracking, rewards calculation, relational PostgreSQL modeling, and real-time
+              analytics dashboards.
+            </p>
+            <div class="tags">
+              <span class="tag">React.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Supabase</span>
+            </div>
+            <div class="proj-foot">
+              <span class="cat">May 2026 – Jun 2026</span>
+              <a
+                href="https://github.com/karthik-08-rgb"
+                target="_blank"
+                rel="noopener"
+                class="proj-link"
+              >
+                View GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 04 -->
+        <article class="project-card reveal">
+          <div class="project-media">
+            <div class="project-visual">
+              <div class="project-visual-metric">5 Benchmarked ML Models</div>
+              <div class="project-visual-sub">Random Forest Top Classifier</div>
+            </div>
+            <span class="project-badge">04 / MACHINE LEARNING</span>
+            <span class="project-index">04</span>
+            <span class="project-image-arrow" aria-hidden="true">↗</span>
+          </div>
+
+          <div class="project-body">
+            <div class="project-num">CLINICAL ML · BENCHMARKING</div>
+            <h3>Heart Disease Prediction using Machine Learning</h3>
+            <p>
+              Developed a clinical predictive tool on the UCI Heart Disease dataset
+              benchmarking Logistic Regression, Decision Tree, KNN, SVM, and Random Forest
+              using accuracy, confusion matrix, and F1-score—deploying Random Forest as
+              the top-performing classifier for early diagnosis support.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Random Forest</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <div class="proj-foot">
+              <span class="cat">Dec 2024 – Feb 2025 · Team: 2</span>
+              <a
+                href="https://github.com/karthik-08-rgb"
+                target="_blank"
+                rel="noopener"
+                class="proj-link"
+              >
+                View GitHub
+              </a>
+            </div>
+          </div>
         </article>
 
       </div>
@@ -1957,24 +1954,36 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
       <div class="edu-intro reveal">
         <div class="eyebrow">Trajectory</div>
         <h2 class="section-title">Work <br><span class="orange">Experience</span></h2>
-        <p>My internship experience so far.</p>
+        <p>Production engineering &amp; AI/ML internship experience.</p>
       </div>
 
       <div class="timeline" id="expTimeline">
 
         <div class="edu-row reveal">
-          <div class="edu-year">MAY – JUL 2026</div>
+          <div class="edu-year">AUG 2026 – PRESENT</div>
           <div class="edu-dot"></div>
           <div class="edu-content">
-            <div class="edu-content-top">
-              <h3>Full Stack Web Development Intern</h3>
-              <button class="cert-btn" type="button" id="openCertModal" aria-label="View internship certificate" title="View internship certificate">📄</button>
-            </div>
-            <p><strong>BharatSkillz</strong> - Wisdombharat Edutech Pvt Ltd</p>
+            <h3>Software Engineer Intern</h3>
+            <p><strong>Intech Additive Solutions Pvt. Ltd.</strong> · Bengaluru, Karnataka · <em>Full-Time, Paid Internship</em></p>
             <ul class="edu-list">
-              <li>Completed an industry-focused internship in full-stack web development, gaining practical experience across frontend and backend technologies.</li>
-              <li>Worked on live software projects, building skills in APIs, debugging, and problem-solving.</li>
-              <li>Gained hands-on exposure to real-world dev workflows, team collaboration, and industry-oriented engineering practices.</li>
+              <li>Develop and enhance Windows desktop application UI components using C#, .NET, WPF, and XAML.</li>
+              <li>Apply MVVM architecture to separate UI logic, ViewModels, and Models while building reusable forms, toolbars, and navigation components.</li>
+              <li>Implement SQLite database integration and CRUD operations supporting default, transaction, and application-settings data.</li>
+              <li>Improve UI/UX across application themes, parameter forms, and support-generation workflows; debug defects and maintain code quality using Git and Azure DevOps pull request workflows.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-row reveal">
+          <div class="edu-year">FEB 2026 – MAY 2026</div>
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <h3>AI &amp; Data Science Intern</h3>
+            <p><strong>AIROBOSOFT Products and Services LLP</strong> · Bengaluru, Karnataka</p>
+            <ul class="edu-list">
+              <li>Designed and developed a real-time Computer Vision Drowsiness Detection System using Python, OpenCV, dlib, Flask, and SQLite for driver fatigue monitoring.</li>
+              <li>Engineered a facial landmark detection and Eye Aspect Ratio (EAR) analysis pipeline processing live webcam feeds to detect prolonged eye closure events.</li>
+              <li>Automated real-time alert generation, event screenshot capture, and SQLite incident logging to build a scalable ADAS safety foundation.</li>
             </ul>
           </div>
         </div>
@@ -1996,39 +2005,62 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
         <div class="skills-intro reveal">
           <div class="eyebrow">What I work with</div>
           <h2 class="section-title">Technical <br><span class="orange">Arsenal</span></h2>
-          <p>Technologies and tools I use to build and ship software.</p>
+          <p>Technologies, frameworks, and tools I use to architect and ship software.</p>
         </div>
 
         <div class="skill-cols reveal">
 
           <div class="skill-col">
             <h3>LANGUAGES</h3>
-            <ul><li>C</li><li>C++</li><li>Python</li></ul>
+            <ul>
+              <li>Python</li>
+              <li>C#</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>HTML5 / CSS3</li>
+              <li>XAML</li>
+            </ul>
           </div>
 
           <div class="skill-col">
-            <h3>FRONTEND</h3>
-            <ul><li>HTML / CSS</li><li>JavaScript</li><li>React</li></ul>
+            <h3>FRONTEND &amp; DESKTOP UI</h3>
+            <ul>
+              <li>React.js</li>
+              <li>WPF</li>
+              <li>MVVM</li>
+              <li>Responsive UI Design</li>
+            </ul>
           </div>
 
           <div class="skill-col">
-            <h3>BACKEND</h3>
-            <ul><li>Flask</li><li>Node.js</li><li>Express.js</li><li>type-script</li></ul>
+            <h3>BACKEND &amp; DATABASES</h3>
+            <ul>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>Flask</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+              <li>Supabase</li>
+              <li>MongoDB</li>
+              <li>SQLite</li>
+            </ul>
           </div>
 
           <div class="skill-col">
-            <h3>DATABASES</h3>
-            <ul><li>SQL</li><li>MongoDB</li><li>Firebase</li></ul>
-          </div>
-
-          <div class="skill-col">
-            <h3>DEVELOPER TOOLS</h3>
-            <ul><li>Git</li><li>VS Code</li><li>CodePen</li><li>Docker</li></ul>
-          </div>
-
-          <div class="skill-col">
-            <h3>ENVIRONMENTS</h3>
-            <ul><li>Windows 10/11</li><li>Ubuntu</li></ul>
+            <h3>AI / ML &amp; TOOLS</h3>
+            <ul>
+              <li>TensorFlow &amp; Keras</li>
+              <li>Scikit-learn</li>
+              <li>OpenCV &amp; dlib</li>
+              <li>RAG / LLMs</li>
+              <li>Git &amp; Azure DevOps</li>
+              <li>Docker</li>
+              <li>AWS</li>
+              <li>VS Code</li>
+            </ul>
           </div>
 
         </div>
@@ -2050,12 +2082,12 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
           <div class="skill-col">
             <h3>SYSTEMS</h3>
-            <ul><li>Operating Systems</li><li>Computer Networks</li><li>System Oriented Architecture</li></ul>
+            <ul><li>Operating Systems</li><li>Computer Networks</li><li>Database Management Systems</li></ul>
           </div>
 
           <div class="skill-col">
-            <h3>OTHER</h3>
-            <ul><li>Cloud Computing</li><li>Machine Learning</li><li>Software Testing</li></ul>
+            <h3>ENGINEERING</h3>
+            <ul><li>Machine Learning</li><li>Software Engineering</li><li>Web Technologies</li></ul>
           </div>
 
         </div>
@@ -2075,41 +2107,19 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
       <div class="edu-intro reveal">
         <div class="eyebrow">Academic record</div>
         <h2 class="section-title">Education <br><span class="orange">Timeline</span></h2>
-        <p>My academic journey so far.</p>
+        <p>Strong computer science fundamentals from Bengaluru.</p>
       </div>
 
       <div class="timeline" id="eduTimeline">
 
         <div class="edu-row reveal">
-          <div class="edu-year">2023 – Present</div>
+          <div class="edu-year">DEC 2022 – MAY 2026</div>
           <div class="edu-dot"></div>
           <div class="edu-content">
-            <h3>Bachelor of Engineering (B.E.) - Information Science &amp; Engineering</h3>
-            <p><strong>BMS College of Engineering</strong>, Bengaluru, Karnataka</p>
-            <p>CGPA: <strong>9.0 / 10</strong></p>
-            <p><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Operating Systems, DBMS, Computer Networks, Cloud Computing, Machine Learning</p>
-          </div>
-        </div>
-
-        <div class="edu-row reveal">
-          <div class="edu-year">2021 – 2023</div>
-          <div class="edu-dot"></div>
-          <div class="edu-content">
-            <h3>12th - Pre-University Education</h3>
-            <p><strong>Padmavati College of Science and Commerce</strong>, Rabakavi-Banahatti</p>
-            <p>Percentage: <strong>87.88%</strong></p>
-            <p><strong>Related Coursework:</strong> Major in Mathematics, Physics, Chemistry and Biology</p>
-          </div>
-        </div>
-
-        <div class="edu-row reveal">
-          <div class="edu-year">2021</div>
-          <div class="edu-dot"></div>
-          <div class="edu-content">
-            <h3>10th - Secondary Education</h3>
-            <p><strong>Basav High School</strong>, Ranna Belagali, Karnataka</p>
-            <p><strong> Board:</strong> Karnataka Secondary Education Examination Board (KSEEB)</p>
-            <p>Percentage: <strong>92%</strong></p>
+            <h3>B.E. in Computer Science and Engineering</h3>
+            <p><strong>Bangalore Institute of Technology (BIT)</strong>, Bengaluru, India</p>
+            <p>CGPA: <strong>8.83 / 10</strong></p>
+            <p><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Object-Oriented Programming, Machine Learning, Database Management Systems, Operating Systems, Computer Networks, Software Engineering, Web Technologies</p>
           </div>
         </div>
 
@@ -2127,67 +2137,30 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
       <div class="project-head reveal">
         <div>
-          <div class="eyebrow">Honors &amp; badges</div>
+          <div class="eyebrow">Credentials</div>
           <h4 class="section-title">Certifications <br><span class="orange">I've earned</span></h4>
         </div>
         <p>
-          Certifications complementing my academic background across cloud
-          infrastructure and networking fundamentals.
+          Verified credentials across cloud computing foundations and Python programming.
         </p>
       </div>
 
       <div class="cert-grid">
 
         <article class="cert-card reveal">
-          <div class="cert-org">Nutanix</div>
-          <h3>Nutanix Certified Associate 6 (NCA)</h3>
-          <p>Certified in multicloud infrastructure fundamentals and core platform concepts.</p>
-          <div class="cert-footer"><span>Multicloud Infrastructure</span></div>
-        
-          <a href="NutanixCertification2026.pdf" class="certificate-trigger" data-certificate="NutanixCertification2026.pdf" aria-label="View Nutanix certificate">View Certificate <span class="arrow">↗</span></a>
-        </article>
-
-        <article class="cert-card reveal">
           <div class="cert-org">Google Cloud</div>
-          <h3>Google Cloud Engineering Certificate</h3>
-          <p>Completed the Google Cloud Career Launchpad engineering track.</p>
-          <div class="cert-footer"><span>Career Launchpad</span></div>
-        
-          <a href="google_cloud.pdf" class="certificate-trigger" data-certificate="google_cloud.pdf" aria-label="View Google Cloud certificate">View Certificate <span class="arrow">↗</span></a>
+          <h3>Google Cloud Computing Foundations Certificate</h3>
+          <p>Completed foundational cloud infrastructure, networking, data, and ML concepts on Google Cloud.</p>
+          <div class="cert-footer"><span>Cloud Computing</span></div>
         </article>
 
         <article class="cert-card reveal">
-          <div class="cert-org">Cisco Networking Academy</div>
-          <h3>Getting Started with Cisco Packet Tracer</h3>
-          <p>Foundational networking simulation and configuration using Cisco Packet Tracer.</p>
-          <div class="cert-footer"><span>Networking Basics</span></div>
-        
-          <a href="Getting_Started_with_Cisco_Packet_Tracer.pdf" class="certificate-trigger" data-certificate="Getting_Started_with_Cisco_Packet_Tracer.pdf" aria-label="View Cisco certificate">View Certificate <span class="arrow">↗</span></a>
+          <div class="cert-org">Cisco</div>
+          <h3>Python Essentials 1</h3>
+          <p>Validated core Python programming fundamentals, control flow, data structures, and problem solving.</p>
+          <div class="cert-footer"><span>Python Programming</span></div>
         </article>
 
-        <article class="cert-card reveal">
-          <div class="cert-org">HCI Course</div>
-          <h3>Human–Computer Interaction</h3>
-          <p>Completed a course focused on user-centered design, usability, and human-computer interaction principles.</p>
-          <div class="cert-footer"><span>HCI Fundamentals</span></div>
-        
-          <a href="HCI_course.pdf" class="certificate-trigger" data-certificate="HCI_course.pdf" aria-label="View HCI course certificate">View Certificate <span class="arrow">↗</span></a>
-        </article>
-
-      </div>
-
-      <div class="rule"></div>
-
-      <div class="beyond-wrap reveal">
-        <div class="eyebrow">Beyond the code</div>
-        <h3 class="beyond-title">Activities &amp; Interests</h3>
-        <div class="beyond">
-          <span class="pill">Rotaract Club Member</span>
-          <span class="pill">UTSAV '25 Volunteer, BMSCE</span>
-          <span class="pill">Kho Kho</span>
-          <span class="pill">Cricket</span>
-          <span class="pill">Web Design</span>
-        </div>
       </div>
 
     </div>
@@ -2211,22 +2184,22 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
             <div class="contact-item">
               <div class="contact-icon">⌖</div>
-              <div><small>Location</small><div>Bengaluru, India</div></div>
+              <div><small>Location</small><div>Bengaluru, Karnataka, India</div></div>
             </div>
 
             <div class="contact-item">
               <div class="contact-icon">✉</div>
-              <div><small>Email</small><a href="mailto:sagarkukkugol@gmail.com">sagarkukkugol@gmail.com</a></div>
+              <div><small>Email</small><a href="mailto:kggotur08@gmail.com">kggotur08@gmail.com</a></div>
             </div>
 
             <div class="contact-item">
               <div class="contact-icon">☎</div>
-              <div><small>Phone</small><a href="tel:+918197740106">+91 81977 40106</a></div>
+              <div><small>Phone</small><a href="tel:+918310180800">+91 8310180800</a></div>
             </div>
 
             <div class="contact-item">
               <div class="contact-icon">in</div>
-              <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/sagarkukkugol/" target="_blank" rel="noopener">linkedin.com/in/sagarkukkugol</a></div>
+              <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/karthik-gotur-5bb32b252/" target="_blank" rel="noopener">linkedin.com/in/karthik-gotur-5bb32b252</a></div>
             </div>
 
             <div class="contact-item">
@@ -2235,7 +2208,7 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
     <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.81 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.08.78 2.17v3.22c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
   </svg>
 </div>
-              <div><small>GitHub</small><a href="https://github.com/sagarkukkugol" target="_blank" rel="noopener">github.com/sagarkukkugol</a></div>
+              <div><small>GitHub</small><a href="https://github.com/karthik-08-rgb" target="_blank" rel="noopener">github.com/karthik-08-rgb</a></div>
             </div>
 
           </div>
@@ -2250,10 +2223,10 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
           <div class="cta-inner">
 
             <div class="eyebrow">Have a role or project?</div>
-            <h3 class="cta-title">Let's build <br><span>something useful</span></h3>
+            <h3 class="cta-title">Let's build <br><span>something impactful</span></h3>
             <p class="cta-desc">
-              Whether it's a full-stack build, a real-time system, or a
-              computer-vision idea — drop me a message below.
+              Whether it's a software engineering role, a full-stack build, or an
+              AI/ML collaboration — drop me a message below.
             </p>
 
             <form id="contactForm" class="contact-form" novalidate>
@@ -2270,22 +2243,18 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
 
               <label class="form-field">
                 <span>Message</span>
-                <textarea name="message" id="contact-message" rows="4" required placeholder="Hey Sagar, I'd like to discuss..."></textarea>
+                <textarea name="message" id="contact-message" rows="4" required placeholder="Hey Karthik, I'd like to discuss..."></textarea>
               </label>
 
-              <!-- FormSubmit honeypot. Real visitors leave this empty. -->
-              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
-                     style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;">
-
               <button class="btn primary" type="submit" id="contactSubmit">
-                Send Web Signal <span class="arrow">→</span>
+                Send Email <span class="arrow">→</span>
               </button>
 
               <p class="form-status" id="contactFormStatus" role="status"></p>
 
               <p class="form-fallback">
                 Prefer email directly?
-                <a href="mailto:sagarkukkugol@gmail.com">sagarkukkugol@gmail.com</a>
+                <a href="mailto:kggotur08@gmail.com">kggotur08@gmail.com</a>
               </p>
 
             </form>
@@ -2306,8 +2275,8 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
      FOOTER
 ========================= -->
 <footer class="container">
-  <span>© 2026 Sagar Kukkugol</span>
-  <span>Built with code &amp; curiosity.</span>
+  <span>© 2026 Karthik Gotur</span>
+  <span>Built with clean code &amp; curiosity.</span>
 </footer>
 
 
@@ -2320,51 +2289,11 @@ footer { border-top: 1px solid var(--line); padding: 25px 0; color: #777169; fon
     <div class="eyebrow">Document</div>
     <h3 id="resumeModalTitle" class="modal-title">Resume</h3>
     <div class="modal-frame">
-      <iframe src="Sagar_Kukkugol_Resume.pdf" title="Sagar Kukkugol Resume"></iframe>
+      <iframe src="public/resume/Karthik_Gotur_Resume_Updated.pdf" title="Karthik Gotur Resume"></iframe>
     </div>
-    <a class="btn primary modal-download" href="Sagar_Kukkugol_Resume.pdf" download="Sagar_Kukkugol_Resume.pdf">
+    <a class="btn primary modal-download" href="public/resume/Karthik_Gotur_Resume_Updated.pdf" download="Karthik_Gotur_Resume_Updated.pdf">
       Download PDF <span class="arrow">↓</span>
     </a>
-  </div>
-</div>
-
-
-<!-- =========================
-     CERTIFICATE MODAL
-========================= -->
-<div class="modal-overlay" id="certModalOverlay" hidden>
-  <div class="modal modal-doc" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
-    <button class="modal-close" type="button" id="closeCertModal" aria-label="Close">✕</button>
-    <div class="eyebrow">Certificate</div>
-    <h3 id="certModalTitle" class="modal-title">Internship — BharatSkillz</h3>
-    <div class="modal-frame">
-      <iframe src="internship.pdf" title="BharatSkillz Internship Certificate"></iframe>
-    </div>
-    <a class="btn primary modal-download" href="internship.pdf" download="BharatSkillz-Internship-Certificate.pdf">
-      Download Certificate <span class="arrow">↓</span>
-    </a>
-  </div>
-</div>
-
-
-<!-- CERTIFICATE VIEW MODAL -->
-<div class="certificate-modal-overlay" id="certificateModalOverlay" hidden>
-  <div class="certificate-modal" role="dialog" aria-modal="true" aria-labelledby="certificateModalTitle">
-    <div class="certificate-modal-head">
-      <div>
-        <div class="eyebrow">Document</div>
-        <h3 id="certificateModalTitle" class="certificate-modal-title">Certificate</h3>
-      </div>
-      <button class="certificate-modal-close" type="button" id="closeCertificateModal">✕</button>
-    </div>
-    <div class="certificate-modal-frame">
-      <iframe id="certificateModalFrame" src="" title="Certificate preview"></iframe>
-    </div>
-    <div class="certificate-modal-foot">
-      <a id="certificateModalDownload" class="btn primary" href="" download>
-        Download Certificate <span class="arrow">↓</span>
-      </a>
-    </div>
   </div>
 </div>
 
@@ -2758,7 +2687,7 @@ initLetterCascade();
 ========================================================= */
 const typedEl = document.getElementById("typedText");
 if (typedEl) {
-  const typedPhrase = "Full-stack developer. MERN · Python · Computer Vision.";
+  const typedPhrase = "Software Engineer. AI/ML · C# / .NET · Full-Stack.";
 
   function typeLoop() {
     let i = 0;
@@ -2851,211 +2780,45 @@ setupModal({
   closeBtnId: "closeResumeModal"
 });
 
-setupModal({
-  overlayId: "certModalOverlay",
-  openTriggerSelector: "#openCertModal",
-  closeBtnId: "closeCertModal"
-});
-
 /* =========================================================
-   CONTACT FORM — FORMSUBMIT AJAX
-   Sends Name + Email + Message to Sagar's personal email.
+   CONTACT FORM — DIRECT EMAIL (mailto:kggotur08@gmail.com)
 ========================================================= */
-/* =========================================================
-   CONTACT FORM
-   Google Apps Script → Google Sheets + Gmail
-========================================================= */
-
 const contactForm = document.getElementById("contactForm");
 const contactSubmit = document.getElementById("contactSubmit");
 const contactFormStatus = document.getElementById("contactFormStatus");
 
-
-const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbwDYba4X_iFIlnWb7fLmHHHMUVoZCvK8w1tX6XbiANphYhYbXfyxVYCUYfrZ50Z2jmzPg/exec";
-
-
 if (contactForm) {
-
-  contactForm.addEventListener("submit", async function(event) {
-
+  contactForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-
-    const name =
-      document.getElementById("contact-name").value.trim();
-
-    const email =
-      document.getElementById("contact-email").value.trim();
-
-    const message =
-      document.getElementById("contact-message").value.trim();
-
-
-    // ==========================================
-    // VALIDATION
-    // ==========================================
+    const name = document.getElementById("contact-name").value.trim();
+    const email = document.getElementById("contact-email").value.trim();
+    const message = document.getElementById("contact-message").value.trim();
 
     if (!name || !email || !message) {
-
-      contactFormStatus.textContent =
-        "Please fill in all fields.";
-
-      contactFormStatus.className =
-        "form-status error";
-
+      contactFormStatus.textContent = "Please fill in all fields.";
+      contactFormStatus.className = "form-status error";
       return;
     }
 
-
-    // ==========================================
-    // EMAIL VALIDATION
-    // ==========================================
-
-    const emailPattern =
-      /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailPattern.test(email)) {
-
-      contactFormStatus.textContent =
-        "Please enter a valid email address.";
-
-      contactFormStatus.className =
-        "form-status error";
-
+      contactFormStatus.textContent = "Please enter a valid email address.";
+      contactFormStatus.className = "form-status error";
       return;
     }
 
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    window.location.href = `mailto:kggotur08@gmail.com?subject=${subject}&body=${body}`;
 
-    // ==========================================
-    // LOADING STATE
-    // ==========================================
-
-    const originalText =
-      contactSubmit.innerHTML;
-
-    contactSubmit.innerHTML =
-      "Sending…";
-
-    contactSubmit.disabled = true;
-
-    contactFormStatus.textContent = "";
-
-    contactFormStatus.className =
-      "form-status";
-
-
-    // ==========================================
-    // SEND TO GOOGLE APPS SCRIPT
-    // ==========================================
-
-    try {
-
-      const response = await fetch(
-        GOOGLE_SCRIPT_URL,
-        {
-          method: "POST",
-
-          headers: {
-            "Content-Type": "text/plain;charset=utf-8"
-          },
-
-          body: JSON.stringify({
-
-            name: name,
-
-            email: email,
-
-            message: message
-
-          })
-        }
-      );
-
-
-      const result =
-        await response.json();
-
-
-      // ==========================================
-      // SUCCESS
-      // ==========================================
-
-      if (result.success) {
-
-        contactSubmit.innerHTML =
-          "Message Sent ✓";
-
-        contactFormStatus.textContent =
-          "Message received. I'll get back to you soon.";
-
-        contactFormStatus.className =
-          "form-status success";
-
-
-        contactForm.reset();
-
-
-        // Return button to normal
-        setTimeout(function() {
-
-          contactSubmit.innerHTML =
-            originalText;
-
-          contactSubmit.disabled =
-            false;
-
-        }, 4000);
-
-
-      } else {
-
-        throw new Error(
-          result.message ||
-          "Message could not be sent."
-        );
-
-      }
-
-
-    } catch (error) {
-
-      console.error(
-        "Contact form error:",
-        error
-      );
-
-
-      contactSubmit.innerHTML =
-        "Failed to send";
-
-
-      contactFormStatus.textContent =
-        "Something went wrong. Please try again or email me directly.";
-
-      contactFormStatus.className =
-        "form-status error";
-
-
-      contactSubmit.disabled =
-        false;
-
-
-      setTimeout(function() {
-
-        contactSubmit.innerHTML =
-          originalText;
-
-      }, 4000);
-
-    }
-
+    contactFormStatus.textContent = "Opening your email client to send to kggotur08@gmail.com.";
+    contactFormStatus.className = "form-status success";
+    contactForm.reset();
   });
-
 }
 /* =========================================================
-   CONTACT ASCII PORTRAIT (uses Sagar's own hero photo)
+   CONTACT ASCII PORTRAIT (uses Karthik's own hero photo)
 ========================================================= */
 const contactAscii = document.querySelector(".contact-ascii");
 const contactCta = document.querySelector(".cta");
@@ -3213,55 +2976,8 @@ if (contactAscii && contactCta && portraitSource) {
 }
 
 
-/* ===== Certificate viewer ===== */
+/* ===== Back to top ===== */
 (function () {
-  const overlay = document.getElementById('certificateModalOverlay');
-  const frame = document.getElementById('certificateModalFrame');
-  const title = document.getElementById('certificateModalTitle');
-  const download = document.getElementById('certificateModalDownload');
-  const close = document.getElementById('closeCertificateModal');
-
-  if (overlay) {
-    const titles = {
-      "NutanixCertification2026.pdf": "Nutanix Certified Associate 6 (NCA)",
-      "google_cloud.pdf": "Google Cloud Engineering Certificate",
-      "Getting_Started_with_Cisco_Packet_Tracer.pdf": "Getting Started with Cisco Packet Tracer",
-      "HCI_course.pdf": "Human–Computer Interaction (HCI) Course"
-    };
-
-    function openCert(file) {
-      if (!file) return;
-      /* Ask the browser PDF viewer to fit the certificate to the available page. */
-      frame.src = file + "#page=1&zoom=page-fit";
-      title.textContent = titles[file] || "Certificate";
-      download.href = file;
-      download.download = file;
-      download.textContent = "Download Certificate ↓";
-      overlay.hidden = false;
-      requestAnimationFrame(() => overlay.classList.add('open'));
-      document.body.style.overflow = 'hidden';
-      close.focus();
-    }
-
-    function closeCert() {
-      overlay.classList.remove('open');
-      setTimeout(() => { overlay.hidden = true; frame.src = ""; }, 220);
-      document.body.style.overflow = '';
-    }
-
-    document.querySelectorAll('.certificate-trigger').forEach(btn => {
-      btn.addEventListener('click', (event) => { event.preventDefault(); openCert(btn.dataset.certificate); });
-    });
-    close.addEventListener('click', closeCert);
-    overlay.addEventListener('click', e => {
-      if (e.target === overlay) closeCert();
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && !overlay.hidden) closeCert();
-    });
-  }
-
-  /* ===== Back to top ===== */
   const top = document.getElementById('backToTop');
   if (top) {
     const updateTop = () => top.classList.toggle('show', window.scrollY > 500);
@@ -3296,7 +3012,7 @@ if (contactAscii && contactCta && portraitSource) {
 
 <script>
 /* =========================================================
-   SSK INTRO SPLASH
+   KG INTRO SPLASH
 ========================================================= */
 (function initIntroSplash() {
   const splash = document.getElementById("introSplash");

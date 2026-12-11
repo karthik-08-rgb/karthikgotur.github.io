@@ -1,208 +1,57 @@
-# Sagar Kukkugol - Portfolio
+# Karthik Gotur — Portfolio
 
 <p align="center">
-  <strong>Full-Stack Developer · Python · Computer Vision · Software Engineering</strong>
+  <strong>Software Engineer · AI/ML &amp; Full-Stack Developer</strong>
 </p>
 
 <p align="center">
-  <a href="https://sagarkukkugol.github.io/">
-    🌐 Live Portfolio
-  </a>
+  <a href="https://github.com/karthik-08-rgb">GitHub</a>
   ·
-  <a href="https://github.com/sagarkukkugol">
-    🐙 GitHub
-  </a>
+  <a href="https://www.linkedin.com/in/karthik-gotur-5bb32b252/">LinkedIn</a>
   ·
-  <a href="https://www.linkedin.com/in/sagarkukkugol/">
-    💼 LinkedIn
-  </a>
+  <a href="mailto:kggotur08@gmail.com">kggotur08@gmail.com</a>
 </p>
 
 ---
 
-## 👋 About
+## About
 
-Hi, I'm **Sagar Kukkugol**, a final-year Information Science & Engineering student at **BMS College of Engineering, Bengaluru**.
+I'm **Karthik Gonibasappa Gotur**, a Computer Science graduate from **Bangalore Institute of Technology (BIT), Bengaluru** (8.83 / 10 CGPA), currently working as a **Software Engineer Intern at Intech Additive Solutions Pvt. Ltd.**
 
-I enjoy building practical software products across the stack, with a particular interest in:
-
-- Full-Stack Web Development
-- Python Development
-- Computer Vision
-- Real-Time Applications
-- REST APIs
-- AI-powered applications
-- Software Engineering
-
-This portfolio showcases my projects, technical skills, education, certifications, experience, and ways to get in touch with me.
+I build Windows desktop applications with **C# / .NET / WPF (MVVM)**, full-stack web platforms with **React / TypeScript / Node.js / PostgreSQL**, and end-to-end **AI/ML & Computer Vision** systems.
 
 ---
 
-## 🚀 Live Portfolio
+## Featured Projects
 
-🌐 **[Visit My Portfolio](https://sagarkukkugol.github.io/)**
+1. **Repo Sage — AI-Powered Repository Intelligence & RAG Platform** *(GenAI Flagship)*  
+   AST repository parsing, vector embeddings, RAG workflows, FastAPI endpoints, MCP server, and React/TypeScript dashboard.  
+   [View Repository](https://github.com/karthik-08-rgb/repo-sage-a-gen-ai-project)
 
-The portfolio is deployed using **GitHub Pages**.
+2. **AI-Powered Diagnostic Imaging System**  
+   DenseNet121 & VGG16 CNNs across 5,000+ X-ray and MRI scans achieving **94% classification accuracy**, paired with Flask inference and automated PDF reporting.
 
----
+3. **Road Warrior Rider Network — Full-Stack Rider Management System**  
+   Centralized rider onboarding, referral tracking, rewards calculation, PostgreSQL relational modeling, and real-time analytics dashboards.
 
-## ✨ Features
-
-- 🎨 Modern responsive portfolio design
-- 🖥️ Fully responsive across desktop, tablet, and mobile
-- 🧑 Interactive profile photo reveal
-- ⚡ Smooth scrolling and animations
-- 💻 Interactive technical skills section
-- 🚀 Project showcase with screenshots
-- 📜 Certificate viewer with PDF preview
-- 📄 Resume download
-- 📧 Working contact form
-- 📊 Contact messages stored in Google Sheets
-- ✉️ Email notification for new messages
-- 🔗 GitHub and LinkedIn integration
-- ⬆️ Back-to-top navigation
-- 🌐 GitHub Pages deployment
+4. **Heart Disease Prediction using Machine Learning**  
+   Benchmarked Logistic Regression, Decision Tree, KNN, SVM, and Random Forest on the UCI Heart Disease dataset using accuracy, confusion matrix, and F1-score.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-
-### Backend / Services
-
-- Google Apps Script
-- Google Sheets
-- Gmail
-
-### Development Tools
-
-- Git
-- GitHub
-- Visual Studio Code
-- GitHub Pages
+- **Languages:** Python, C#, Java, C, TypeScript, JavaScript, SQL, HTML5, CSS3, XAML
+- **Frontend & Desktop UI:** React.js, WPF, MVVM, Responsive UI Design
+- **Backend & Databases:** Node.js, Express.js, Flask, FastAPI, PostgreSQL, Supabase, MongoDB, SQLite
+- **AI / ML & Tools:** TensorFlow, Keras, Scikit-learn, OpenCV, dlib, RAG / LLMs, Git, Azure DevOps, Docker, AWS
 
 ---
 
-## 💻 Featured Projects
+## Local Setup & Deployment
 
-### 1. Real-Time Chat Application with Ledger
+This is a zero-build static HTML/CSS/JS portfolio ready for **GitHub Pages** or any static host:
 
-A full-stack real-time communication platform featuring:
-
-- One-to-one messaging
-- User authentication
-- AI chat assistance
-- Voice and video calling
-- Real-time communication
-- In-chat ledger
-- Real-time synchronization
-
-**Technologies:**
-
-`MongoDB` `Express.js` `React` `Node.js` `Socket.io` `WebRTC`
-
-🔗 **[View Repository](https://github.com/sagarkukkugol/fullstack-real-time-chat-app/tree/ledger)**
-
----
-
-### 2. Real-Time Traffic Congestion Detection
-
-A computer-vision based web application designed to detect and track vehicles and pedestrians from:
-
-- Uploaded videos
-- Live camera feeds
-
-The system uses object detection and tracking to estimate traffic conditions and classify congestion levels as:
-
-- 🟢 Low
-- 🟡 Moderate
-- 🔴 High
-
-**Technologies:**
-
-`Python` `YOLOv5` `OpenCV` `Flask` `SORT` `REST API`
-
----
-
-## 📚 Technical Skills
-
-### Languages
-
-- C
-- C++
-- Python
-
-### Frontend
-
-- HTML
-- CSS
-- JavaScript
-- React
-
-### Backend
-
-- Flask
-- Node.js
-- Express.js
-
-### Database
-
-- SQL
-- MongoDB
-
-### Developer Tools
-
-- Git
-- VS Code
-- CodePen
-- Docker
-
-### Operating Systems
-
-- Windows 10/11
-- Ubuntu
-
----
-
-## 🎓 Education
-
-### BMS College of Engineering
-
-**Information Science & Engineering**
-
-Bengaluru, India
-
-**Current CGPA:** 9.0 / 10
-
----
-
-## 📜 Certifications
-
-The portfolio includes certificates and courses in areas including:
-
-- Nutanix
-- Google Cloud
-- Cisco Networking
-- Human–Computer Interaction (HCI)
-- Internship / professional certifications
-
-Certificates can be viewed directly from the portfolio using the built-in PDF viewer.
-
----
-
-## 📬 Contact System
-
-The portfolio includes a functional contact system.
-
-When a visitor submits:
-
-```text
-Name
-Email
-Message
+1. Add your headshot at `public/images/profile.jpg` (a fallback SVG is included if not present yet).
+2. Add your resume PDF at `public/resume/Karthik_Gotur_Resume_Updated.pdf`.
+3. Open `index.html` locally or deploy directly via GitHub Pages.

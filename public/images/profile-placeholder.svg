@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Karthik Gotur profile placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141413"/>
+      <stop offset="100%" stop-color="#0b0b0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#943d24" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#943d24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="640" fill="url(#bg)"/>
+  <rect width="600" height="640" fill="url(#glow)"/>
+  <circle cx="300" cy="235" r="78" fill="#1d1b18" stroke="#943d24" stroke-width="2.5"/>
+  <path d="M160 510c0-82 62-135 140-135s140 53 140 135" fill="#1d1b18" stroke="#943d24" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="300" y="252" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#fffbf0" letter-spacing="2">KG</text>
+  <text x="300" y="575" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#b6afa4" letter-spacing="3">KARTHIK GOTUR · BENGALURU</text>
+</svg>
